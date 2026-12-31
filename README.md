@@ -1,6 +1,6 @@
 # Omid Amiri
 
-Researcher and engineer working across interactive machine learning, creative robotics, AI agent tooling, VR/HRI, and physics simulation.
+Researcher and engineer working across interactive machine learning, creative robotics, AI agent tooling, VR/HCI, and physics simulation.
 
 MSc Creative Robotics, Creative Computing Institute (UAL) · BSc Mechanical Engineering, Sharif University of Technology · [Portfolio](https://amiribros.com/omid)
 
