@@ -16,4 +16,4 @@ MSc Creative Robotics, Creative Computing Institute (UAL) · BSc Mechanical Engi
 
 ## Technical Focus
 
-`Python` · `C# / Unity` · `Lean 4` · `Interactive Machine Learning` · `Speech & Facial Animation` · `VR / OpenXR` · `MCP & Agent Evaluation`
+`Python` · `C# / Unity` · `Interactive Machine Learning` · `Speech & Facial Animation` · `VR / OpenXR` · `MCP & Agent Evaluation`
